@@ -202,7 +202,7 @@
   <section class="pitch center">
     <div class="wrap">
       <h2>רוצים שאני אעבוד איתכם על המודעות?</h2>
-      <a class="cta" id="mirrorCta" href="https://elev8.co.il/miror?utm_source=elev8-site&utm_medium=free-guide&utm_campaign=script-guide&utm_content=bottom-cta" style="margin-top:24px">בואו נדבר על זה</a>
+      <a class="cta" id="whatsappCta" href="https://wa.me/972547854866?text=%D7%94%D7%99%D7%99%21%20%D7%A8%D7%90%D7%99%D7%AA%D7%99%20%D7%90%D7%AA%20%D7%94%D7%9E%D7%93%D7%A8%D7%99%D7%9A%20%D7%9C%D7%AA%D7%A1%D7%A8%D7%99%D7%98%D7%99%D7%9D%20%D7%95%D7%A8%D7%A6%D7%99%D7%AA%D7%99%20%D7%9C%D7%93%D7%91%D7%A8%20%D7%A2%D7%9C%20%D7%94%D7%9E%D7%95%D7%93%D7%A2%D7%95%D7%AA" target="_blank" rel="noopener" style="margin-top:24px">בואו נדבר על זה</a>
     </div>
   </section>
 
@@ -228,18 +228,10 @@
 <script src="accessibility-widget.js" defer></script>
 
 <script>
-  /* ---------- UTM: מעבירים ?src= הנכנס הלאה בתור utm_term בקישור ל-/miror ---------- */
-  var mirrorCta = document.getElementById('mirrorCta');
-  (function () {
-    var src = new URLSearchParams(window.location.search).get('src');
-    if (src) {
-      var url = new URL(mirrorCta.href);
-      url.searchParams.set('utm_term', src);
-      mirrorCta.href = url.toString();
-    }
-  })();
-  mirrorCta.addEventListener('click', function () {
-    if (typeof fbq !== 'undefined') fbq('trackCustom', 'ClickMirrorCTA', { content_name: 'scripts-guide-bottom-cta' });
+  /* ---------- כפתור "בואו נדבר על זה" - פתוח לוואטסאפ ---------- */
+  var whatsappCta = document.getElementById('whatsappCta');
+  whatsappCta.addEventListener('click', function () {
+    if (typeof fbq !== 'undefined') fbq('trackCustom', 'ClickWhatsAppCTA', { content_name: 'scripts-guide-bottom-cta' });
   });
 
   /* ---------- הורדת המדריך ---------- */
